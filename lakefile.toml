@@ -1,1 +1,6 @@
-/home/user/Doubao/chats/38457055132500994/verify/varian/lakefile.toml
+name = "doubao-nobel-varian-information-technology-economics-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
